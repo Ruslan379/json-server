@@ -389,7 +389,7 @@
     },
     "url": {
       "wikipedia": "https://ru.wikipedia.org/wiki/%D0%A1%D1%83-25",
-      "main": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Sukhoi_Su-25SM_%C2%ABRoman_Filipov%C2%BB_05.jpg",
+      "main": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Sukhoi_Su-25_in_Ukrainian_service_269_n_%28cropped%29.jpg",
       "promotional": "https://lh3.googleusercontent.com/pw/AP1GczP7vqKpOvqlaNquH-uuUHVi3kAPfMvHBgaXBntV1ZwzoAvZeQgjnJlqJnZA2-lAu2ubn5jxor2geATSaR0A1mFpls51nKm6_OPPrXOEN2YvE52n2EM7Sl4ssIkvsAHyogJmAdT_xd_pTLFKhcDKecX0=w1084-h1838-s-no-gm?authuser=0"
     },
     "manufacturing": {
@@ -479,7 +479,7 @@
     "url": {
       "wikipedia": "https://ru.wikipedia.org/wiki/Grumman_F-14_Tomcat",
       "main": "https://upload.wikimedia.org/wikipedia/commons/f/f7/US_Navy_051105-F-5480T-005_An_F-14D_Tomcat_conducts_a_mission_over_the_Persian_Gulf-region.jpg",
-      "promotional": "https://lh3.googleusercontent.com/pw/AP1GczNyRJlWO2ki4tSpbCXhowMOcD6DCnUOqdDbrrMuObFy8W7mv6uKdL8K_HUO2N7OlNQaN2U5BDQTuatfMaaVjuhD9s9rJYSCq_tZQAxaQ-ydFSJ8EwF8rPsFPoZvJXyI60CKHc_YSo4y17xUPf0yiSr_=w913-h847-s-no-gm?authuser=0"
+      "promotional": "https://lh3.googleusercontent.com/pw/AP1GczNJ2HTDIyDoFQAKqxu8FHIowobYoF_l8O5RhST8L0NBIH2xST9OE3xTdfnNm25Kc2SCwDLBo4BfqayQiqoCd1TR-ZRybMDinXcieCI8TT-eyZs_2T0dfizZPFO3ViNsIF_2ueQpARA64kVht6EgL-Qq=w1472-h1069-s-no-gm?authuser=0"
     },
     "manufacturing": {
       "start": "1974-01-01T00:00:00",
@@ -492,7 +492,7 @@
       "colorsPrice": {
         "white": 830,
         "black": 850,
-        "desert": "_900"
+        "desert": 900
       },
       "actualImages": [
         "/airplane-model-store3-state2-form1-lifeCycle-HTTPrequests-Hooks/images/planes-actual/f-14-white-comp-1.jpg",
