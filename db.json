@@ -2265,7 +2265,7 @@
             "url": {
                 "wikipedia": "https://ru.wikipedia.org/wiki/Chance_Vought_F4U_Corsair",
                 "main": "https://upload.wikimedia.org/wikipedia/commons/6/66/Vought_F4U_Corsair_%28USMC%29.jpg",
-                "promotional": "https://lh3.googleusercontent.com/pw/AP1GczNh-CpdG_a_fuuSMlc9VCN7ShubGyMaFx52L4FclMvqYWeuC99keF6BY8Wy5KTY1Tfqf0Q9Pa8LRYtV4ihBl5Un2hRhdm0yqIpu6RmKUVSXNqcipmN-iuBpIYlHtdP9vIiZEnvhs34g4B623cFbalwF=w1354-h938-s-no-gm?authuser=0"
+                "promotional": "https://lh3.googleusercontent.com/pw/AP1GczMl_wY45-dQ1WjA4xEEiWuC0pqwBdlwKypvQ4HbPxOLESClcHUEi0zTCHp3tkkOLhGqUKplGOlOH8tpe2GuYI9JexIocUFksro32fnTAKv8xL-JnYtaIOgOKlLryGgMhSjatQnX37U2KhqSX-em15M0=w864-h1152-s-no-gm?authuser=0"
             },
             "manufacturing": {
                 "start": "1940-01-01T00:00:00",
@@ -2283,8 +2283,8 @@
                     "navyBlue": 0,
                     "darkGrey": 0,
                     "white": 0,
-                    "blueLarge": 1010,
-                    "lightBlueLarge": 1050
+                    "blue_large": 1010,
+                    "lightBlue_large": 1050
                 },
                 "actualImages": [
                     "/airplane-model-store3-state2-form1-lifeCycle-HTTPrequests-Hooks/images/planes-actual/f4u-comp-1.jpg",
@@ -2407,7 +2407,7 @@
             "url": {
                 "wikipedia": "https://ru.wikipedia.org/wiki/Chengdu_J-20",
                 "main": "https://upload.wikimedia.org/wikipedia/commons/a/a2/J-20_at_Airshow_China_2016.jpg",
-                "promotional": "https://lh3.googleusercontent.com/pw/AP1GczOTj8ZD9RuRaphQgMDL1v_TlbRuOvT4XQ4pjOtVNkYlJ5UOMLlgS2ICFEuqTO0GCdstNp2fc8Afqji071tQzaHeqhw43MgrFt3tqqcpUHvPm9Mu6GX8uowuspCGXYyHAHl84SXBllsrKX-mWmcXNEkG=w1345-h1007-s-no-gm?authuser=0"
+                "promotional": "https://lh3.googleusercontent.com/pw/AP1GczMWPtFV0SerFNON5M3WmDWaOLJ0o37dSABDLOsvnBGYXj8lDSB-k91IiD6tAa50V5ivLa9R725dnrytq6_KXRIc6hk6Ksvc6D88_Aeo-B4phu6zwZYoRgbNR3bjdpHdR4ExuVKbq-Y4VrVSBexHZXXn=w864-h1152-s-no-gm?authuser=0"
             },
             "manufacturing": {
                 "start": "2011-01-01T00:00:00",
@@ -2515,7 +2515,7 @@
             "url": {
                 "wikipedia": "https://ru.wikipedia.org/wiki/F-22_Raptor",
                 "main": "https://upload.wikimedia.org/wikipedia/commons/1/1e/F-22_Raptor_edit1_%28cropped%29.jpg",
-                "promotional": "https://lh3.googleusercontent.com/pw/AP1GczOMavfHaYVT4eTIeMRu7Nf0sCXN6W5n2fjjpna_xFwpNWe2F4smHwIEGN_HY2aDibjQrABBD7JhPCvrZHtfN2jOP4ilY-rD94SLpTB62YeBBOLrVzKEQ7y-ck57_vHkvteGiAG23FrQYXA5mQeriSIx=w916-h907-s-no-gm?authuser=0"
+                "promotional": "https://lh3.googleusercontent.com/pw/AP1GczOmG1iPxwb6aSPrKrhT6qeUp2ntNe2Nf5aUYfZf_itD332qaHj45Y2c7ziyUC5h-VQBV4XSwMRFChFkIhV0uzvCeHvrPej7vNj5qgAZxom3XpM0MOhhiGEO78ZAzxeC-TqYIb1EY2yDDDWXAL4CZuAT=w1315-h1192-s-no-gm?authuser=0"
             },
             "manufacturing": {
                 "start": "2001-01-01T00:00:00",
@@ -2556,7 +2556,7 @@
             "url": {
                 "wikipedia": "https://ru.wikipedia.org/wiki/Northrop_B-2_Spirit",
                 "main": "https://upload.wikimedia.org/wikipedia/commons/3/3f/B-2_first_flight_071201-F-9999J-034.jpg",
-                "promotional": "https://lh3.googleusercontent.com/pw/AP1GczPlOJa_nz3Ch08sMU0GWfU3ZsRJsitvgpvb1tBucxFF2I7J89X1JhWGP-7BwF_LdZHkk2kbWWx8msIXr4YId3DiOkbmnLI91WJik0QPR5VmE0QoV1sY8HrOQztzLhCxVro3bA9kO-PGzA0Vt0iOUHIZ=w848-h847-s-no-gm?authuser=0"
+                "promotional": "https://lh3.googleusercontent.com/pw/AP1GczNOYMd8-BxoY8ONYwl5iSDNLpfBNlosqim962ujrTBsbPqETC9zb7ncyiLTQfMWqesW7OqwfrgsOsnkNf3wQxdFQI_wKqYzUXYuzcFeszWwVVLhxSHPX9aC_CawphhmPkFZ-Okt52JxEnSA_HpB71z1=w1316-h1210-s-no-gm?authuser=0"
             },
             "manufacturing": {
                 "start": "1989-01-01T00:00:00",
@@ -2598,7 +2598,7 @@
                 "wikipedia": "https://en.wikipedia.org/wiki/Shenyang_J-35",
                 "main": "https://focus.ua/static/storage/thumbs/1840x930/e/b5/eibsv6-3c005ff49a942c5f05fa898e73848b5e.webp?v=5162_1",
                 "main2": "https://defencesecurityasia.com/wp-content/uploads/2026/01/SEQUVKBGWVNCVB7ANIVMEZBJK4-scaled.avif",
-                "promotional": "https://lh3.googleusercontent.com/pw/AP1GczOVEGi_WSDdUwM00yPsF3JjXpGDM-uvpYGuawEYe4qIjypQQQGfL59PeFx7qaLoGmqhIviddOyCNVKtpu5ZGOex5L6x_J9DCaj1BCUGEDG_gEATmjvd0_FoI_W5I8c3m8a5Dt5YwctxsslH7McTK-eF=w1351-h987-s-no-gm?authuser=0"
+                "promotional": "https://lh3.googleusercontent.com/pw/AP1GczNwXczeXSW-FSX73Oj53YcMLKEhhD6LCOtpH1V5a9-3U5KcwciA17XeRi3wvbLr3zSinvAJo4I4qk0GjVrXbDTBpPZucIQDseXbAOZS_0MGt0Rc87jMVx0mL5B4xbTPZlf5kHWeoydWzWn91wxqFE4W=w1315-h1221-s-no-gm?authuser=0"
             },
             "manufacturing": {
                 "start": "2021-01-01T00:00:00",
@@ -2681,7 +2681,7 @@
             "url": {
                 "wikipedia": "https://ru.wikipedia.org/wiki/Messerschmitt_Bf_109",
                 "main": "https://upload.wikimedia.org/wikipedia/commons/9/95/Messerschmitt_Bf_109E_at_Thunder_Over_Michigan.jpg",
-                "promotional": "https://lh3.googleusercontent.com/pw/AP1GczOWVFojsM7hwkdx3rmAVLM8AAi-j_hnPT3Udrm7eUQT3cx5NHYTEhaNj-grL2Nm4oKkCpHuBO-EX8VYbq-0iCwgn1Eco5yMATFdm0p4yzUYpgib9qwCtNRhyrbIAla7i_iDZhystPFeW2KqC5oK6tcO=w1330-h1159-s-no-gm?authuser=0"
+                "promotional": "https://lh3.googleusercontent.com/pw/AP1GczOPv6vYeLnuqtSxcCP_yS72m9LFfOYFvPQWXff60kjaCsE_bEduiyyTVmEES1zAjX1gmZPrEMUVOSaYr2B3H6XajaUfBBKIk3YWI-nO7OOMa8TRhowJVYmpmPkOTRWcvLXH0lTnB-M9-Tp4fEVmy2jl=w864-h1152-s-no-gm?authuser=0"
             },
             "manufacturing": {
                 "start": "1936-01-01T00:00:00",
@@ -2699,8 +2699,8 @@
                     "grey": "_650",
                     "blue": "_670",
                     "White": "_630",
-                    "greenWhiteLarge": "_1050",
-                    "yellowGreenWhiteLarge": "_1090"
+                    "greenWhite_large": "_1050",
+                    "yellowGreenWhite_large": "_1090"
                 },
                 "actualImages": [
                     "/airplane-model-store3-state2-form1-lifeCycle-HTTPrequests-Hooks/images/planes-actual/bf-109-yellow-comp-1.jpg",
@@ -2743,7 +2743,7 @@
                 "colorsPrice": {
                     "white_24-46": 830,
                     "black_25-6": 850,
-                    "desert_2": 900
+                    "military_2": 900
                 },
                 "actualImages": [
                     "/airplane-model-store3-state2-form1-lifeCycle-HTTPrequests-Hooks/images/planes-actual/f-14-white-comp-1.jpg",
@@ -2904,7 +2904,7 @@
             "url": {
                 "wikipedia": "https://ru.wikipedia.org/wiki/McDonnell_Douglas_F-15_Eagle",
                 "main": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/F-15C_%D0%BD%D0%B0%D0%B4_%D0%A2%D0%B8%D1%85%D0%B8%D0%BC_%D0%BE%D0%BA%D0%B5%D0%B0%D0%BD%D0%BE%D0%BC.jpg/3840px-F-15C_%D0%BD%D0%B0%D0%B4_%D0%A2%D0%B8%D1%85%D0%B8%D0%BC_%D0%BE%D0%BA%D0%B5%D0%B0%D0%BD%D0%BE%D0%BC.jpg",
-                "promotional": "https://lh3.googleusercontent.com/pw/AP1GczP566NGFuHUUjOTI-CkAqEMbLTBrN7QCQpFuy1UjgtbEtKgMXEpmL_6mt30qm5nTGszZRa6e5RkgsYA9BfPJCOqHwP7KRigLsk58gdmdsBa84o2zrnruIJXpUrJcgqaebOa7oT-zz5DK_x7sPpHFLSy=w1400-h1002-s-no-gm?authuser=0"
+                "promotional": "https://lh3.googleusercontent.com/pw/AP1GczNR0SXTtLsCXkT5Ne1sXL_uYPJvUPFeaN40XQ1QrKeJ_bLh_wI2rkktZpBg2wz6qgXEjQCraNuvT40tSZ4gZNuuF07UIC1Njip2wwoxJdTJFmY0XMvJ7chwl27ZDyQQMqUenhV8WvKuWUaxsOXVGNVv=w864-h1152-s-no-gm?authuser=0"
             },
             "manufacturing": {
                 "start": "1976-01-01T00:00:00",
@@ -2918,7 +2918,7 @@
                 "colorsPrice": {
                     "silverSmall": 370,
                     "gray_26-12": "_920",
-                    "desert_26-32": "_1010"
+                    "military_26-32": "_1010"
                 },
                 "actualImages": [
                     "/airplane-model-store3-state2-form1-lifeCycle-HTTPrequests-Hooks/images/planes-actual/f-15-comp-1.jpg",
@@ -3056,8 +3056,8 @@
                     "silverlDark": 660,
                     "grey": 680,
                     "green": 690,
-                    "yellowBlueLarge": 1050,
-                    "greenRedLarge": 1090
+                    "yellowBlue_large": 1050,
+                    "greenRed_large": 1090
                 },
                 "actualImages": [
                     "/airplane-model-store3-state2-form1-lifeCycle-HTTPrequests-Hooks/images/planes-actual/p-51-comp-1.jpg",
@@ -3414,7 +3414,7 @@
                     "color4": "_480",
                     "color5": "_480",
                     "color6": "_480",
-                    "brownLargeX": 2500
+                    "brown_largeX": 2500
                 },
                 "_actualImages": [
                     "/airplane-model-store3-state2-form1-lifeCycle-HTTPrequests-Hooks/images/planes-actual/hurricane-comp-1.jpg",
@@ -3585,15 +3585,15 @@
                     48
                 ],
                 "colorsPrice": {
-                    "oldModel": 2900,
-                    "greenLarge": 1150,
-                    "silverLarge": 1190
+                    "grey_museumExhibit": 4500,
+                    "green_large": 1150,
+                    "silver_large": 1190
                 },
                 "_actualImages": [
-                    "/airplane-model-store3-state2-form1-lifeCycle-HTTPrequests-Hooks/images/planes-actual/av-8b-comp-1.jpg",
-                    "/airplane-model-store3-state2-form1-lifeCycle-HTTPrequests-Hooks/images/planes-actual/av-8b-comp-2.jpg",
-                    "/airplane-model-store3-state2-form1-lifeCycle-HTTPrequests-Hooks/images/planes-actual/av-8b-comp-3.jpg",
-                    "/airplane-model-store3-state2-form1-lifeCycle-HTTPrequests-Hooks/images/planes-actual/av-8b-comp-4.jpg"
+                    "/airplane-model-store3-state2-form1-lifeCycle-HTTPrequests-Hooks/images/planes-actual/p-38-comp-1.jpg",
+                    "/airplane-model-store3-state2-form1-lifeCycle-HTTPrequests-Hooks/images/planes-actual/p-38-comp-2.jpg",
+                    "/airplane-model-store3-state2-form1-lifeCycle-HTTPrequests-Hooks/images/planes-actual/p-38-comp-3.jpg",
+                    "/airplane-model-store3-state2-form1-lifeCycle-HTTPrequests-Hooks/images/planes-actual/p-38-comp-4.jpg"
                 ],
                 "_actualFullImages": [
                     "https://",
@@ -3680,6 +3680,77 @@
                     "https://lh3.googleusercontent.com/pw/AP1GczO9pojrOcjz5KrCR12A_TD440B3Wfv8rF3GWgYmbeKwb0OpPui144rNQNC8Gbsqy0dQdBokGC6Qy7-EI8cZQn21C8q29pnZ_ooyp5vbsNPnbhldKeaiw-KW_6JikaQZA7mTASWZ5L8qwuvquiAxXBdI=w2450-h1838-s-no-gm?authuser=0",
                     "https://lh3.googleusercontent.com/pw/AP1GczNMTQhrHErDpUluOgEtfXBwi529N-Fbwr7m-ASXdWjF6JJagrzor3n-GnkZVvSz4bwJua8JJgiNxkmp4IpUlWSRf5lI0JKZuGEVLjmjBB0meZN1qxBzVNIjp-7vARDTjs3GSz5kL1avS8Sq3FcB466p=w2450-h1838-s-no-gm?authuser=0",
                     "https://lh3.googleusercontent.com/pw/AP1GczOHj8EzLWrZv969bxk2o_IPT1CORzf-jfiUzfehzDBpSWSqD06NDjWHHAHD6z5U4CbxtH2xN3N3f-CyqWHFpHUPa5OpaQrBxXI4cxn1wqUT-dyp8TKVDtPKC3sr65gQOail_S4zYnn3apANA-5HwDzH=w2450-h1838-s-no-gm?authuser=0"
+                ]
+            }
+        },
+        {
+            "id": "0027",
+            "aircraftType": "plane",
+            "name": {
+                "brief": "Spitfire",
+                "full": "Supermarine Spitfire",
+                "nickname": "Спіт, Вогнеплюй, Шпиц,  («Spit», «Spitfire», «Spitz»)"
+            },
+            "info": {
+                "year": 1936,
+                "countries": [
+                    "Велика Британія"
+                ],
+                "type": "Винищувач",
+                "price": "12604 фунти стерлінгів (£3,1 млн -> $4,7 млн)",
+                "description": "Британський винищувач часів Другої світової війни. За своєю конструкцією це одномоторний суцільнометалевий моноплан з низько розташованим крилом і шасі що прибирається. Різні модифікації літака використовувалися в ролі винищувача, винищувача-перехоплювача, висотного літака, винищувача-бомбардувальника і літака-розвідника"
+            },
+            "url": {
+                "wikipedia": "https://ru.wikipedia.org/wiki/Supermarine_Spitfire",
+                "main": "https://upload.wikimedia.org/wikipedia/commons/3/31/Ray_Flying_Legends_2005-1.jpg?utm_source=ru.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+                "main2": "https://upload.wikimedia.org/wikipedia/commons/9/95/Supermarine_Spitfire_Mk_XVI_NR.jpg?utm_source=ru.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+                "promotional": "https://lh3.googleusercontent.com/pw/AP1GczOp6TBkdUNF72cBrA55GV0sqgG7Z7Xi5zLmlRdWzEyKyzDH3i0MGwHMroMewJ3nkZfhtPwnxxkpo3LVRKYHO7QN22Ofz6Ts16cU0-dDDfugX7pzah2V77R3MpNV6VDDZfqIEChR3w4RviPSy6Wb0-W3=w864-h1152-s-no-gm?authuser=0"
+            },
+            "manufacturing": {
+                "start": "1938-01-01T00:00:00",
+                "end": "1948-01-01T00:00:00"
+            },
+            "model": {
+                "scale": [
+                    48,
+                    35
+                ],
+                "colorsPrice": {
+                    "color1": "_550",
+                    "color2": "_550",
+                    "color3": "_550",
+                    "color4": "_550",
+                    "color5": "_550",
+                    "color6": "_550",
+                    "green_largeX": "_2950"
+                },
+                "_actualImages": [
+                    "/airplane-model-store3-state2-form1-lifeCycle-HTTPrequests-Hooks/images/planes-actual/spitfire-comp-1.jpg",
+                    "/airplane-model-store3-state2-form1-lifeCycle-HTTPrequests-Hooks/images/planes-actual/spitfire-comp-2.jpg",
+                    "/airplane-model-store3-state2-form1-lifeCycle-HTTPrequests-Hooks/images/planes-actual/spitfire-comp-3.jpg",
+                    "/airplane-model-store3-state2-form1-lifeCycle-HTTPrequests-Hooks/images/planes-actual/spitfire-comp-4.jpg"
+                ],
+                "actualFullImages": [
+                    "https://",
+                    "https://",
+                    "https://",
+                    "https://",
+                    "https://",
+                    "https://",
+                    "https://",
+                    "https://",
+                    "https://",
+                    "https://",
+                    "https://",
+                    "https://",
+                    "https://",
+                    "https://",
+                    "https://",
+                    "https://",
+                    "https://",
+                    "https://",
+                    "https://",
+                    "https://"
                 ]
             }
         }
@@ -4178,7 +4249,7 @@
                 "colorsPrice": {
                     "white": 830,
                     "black": 850,
-                    "desert": "_900"
+                    "military": "_900"
                 },
                 "actualImages": [
                     "/airplane-model-store3-state2-form1-lifeCycle-HTTPrequests/images/planes-actual/f-14-white-comp-1.jpg",
@@ -4775,7 +4846,7 @@
             "url": {
                 "wikipedia": "https://ru.wikipedia.org/wiki/Chance_Vought_F4U_Corsair",
                 "main": "https://upload.wikimedia.org/wikipedia/commons/6/66/Vought_F4U_Corsair_%28USMC%29.jpg",
-                "promotional": "https://lh3.googleusercontent.com/pw/AP1GczNh-CpdG_a_fuuSMlc9VCN7ShubGyMaFx52L4FclMvqYWeuC99keF6BY8Wy5KTY1Tfqf0Q9Pa8LRYtV4ihBl5Un2hRhdm0yqIpu6RmKUVSXNqcipmN-iuBpIYlHtdP9vIiZEnvhs34g4B623cFbalwF=w1354-h938-s-no-gm?authuser=0"
+                "promotional": "https://lh3.googleusercontent.com/pw/AP1GczMl_wY45-dQ1WjA4xEEiWuC0pqwBdlwKypvQ4HbPxOLESClcHUEi0zTCHp3tkkOLhGqUKplGOlOH8tpe2GuYI9JexIocUFksro32fnTAKv8xL-JnYtaIOgOKlLryGgMhSjatQnX37U2KhqSX-em15M0=w864-h1152-s-no-gm?authuser=0"
             },
             "manufacturing": {
                 "start": "1940-01-01T00:00:00",
@@ -4793,8 +4864,8 @@
                     "navyBlue": 0,
                     "darkGrey": 0,
                     "white": 0,
-                    "blueLarge": 1010,
-                    "lightBlueLarge": 1050
+                    "blue_large": 1010,
+                    "lightBlue_large": 1050
                 },
                 "actualImages": [
                     "/airplane-model-store3-state2-form1-lifeCycle-HTTPrequests-Hooks/images/planes-actual/f4u-comp-1.jpg",
@@ -4917,7 +4988,7 @@
             "url": {
                 "wikipedia": "https://ru.wikipedia.org/wiki/Chengdu_J-20",
                 "main": "https://upload.wikimedia.org/wikipedia/commons/a/a2/J-20_at_Airshow_China_2016.jpg",
-                "promotional": "https://lh3.googleusercontent.com/pw/AP1GczOTj8ZD9RuRaphQgMDL1v_TlbRuOvT4XQ4pjOtVNkYlJ5UOMLlgS2ICFEuqTO0GCdstNp2fc8Afqji071tQzaHeqhw43MgrFt3tqqcpUHvPm9Mu6GX8uowuspCGXYyHAHl84SXBllsrKX-mWmcXNEkG=w1345-h1007-s-no-gm?authuser=0"
+                "promotional": "https://lh3.googleusercontent.com/pw/AP1GczMWPtFV0SerFNON5M3WmDWaOLJ0o37dSABDLOsvnBGYXj8lDSB-k91IiD6tAa50V5ivLa9R725dnrytq6_KXRIc6hk6Ksvc6D88_Aeo-B4phu6zwZYoRgbNR3bjdpHdR4ExuVKbq-Y4VrVSBexHZXXn=w864-h1152-s-no-gm?authuser=0"
             },
             "manufacturing": {
                 "start": "2011-01-01T00:00:00",
@@ -5025,7 +5096,7 @@
             "url": {
                 "wikipedia": "https://ru.wikipedia.org/wiki/F-22_Raptor",
                 "main": "https://upload.wikimedia.org/wikipedia/commons/1/1e/F-22_Raptor_edit1_%28cropped%29.jpg",
-                "promotional": "https://lh3.googleusercontent.com/pw/AP1GczOMavfHaYVT4eTIeMRu7Nf0sCXN6W5n2fjjpna_xFwpNWe2F4smHwIEGN_HY2aDibjQrABBD7JhPCvrZHtfN2jOP4ilY-rD94SLpTB62YeBBOLrVzKEQ7y-ck57_vHkvteGiAG23FrQYXA5mQeriSIx=w916-h907-s-no-gm?authuser=0"
+                "promotional": "https://lh3.googleusercontent.com/pw/AP1GczOmG1iPxwb6aSPrKrhT6qeUp2ntNe2Nf5aUYfZf_itD332qaHj45Y2c7ziyUC5h-VQBV4XSwMRFChFkIhV0uzvCeHvrPej7vNj5qgAZxom3XpM0MOhhiGEO78ZAzxeC-TqYIb1EY2yDDDWXAL4CZuAT=w1315-h1192-s-no-gm?authuser=0"
             },
             "manufacturing": {
                 "start": "2001-01-01T00:00:00",
@@ -5066,7 +5137,7 @@
             "url": {
                 "wikipedia": "https://ru.wikipedia.org/wiki/Northrop_B-2_Spirit",
                 "main": "https://upload.wikimedia.org/wikipedia/commons/3/3f/B-2_first_flight_071201-F-9999J-034.jpg",
-                "promotional": "https://lh3.googleusercontent.com/pw/AP1GczPlOJa_nz3Ch08sMU0GWfU3ZsRJsitvgpvb1tBucxFF2I7J89X1JhWGP-7BwF_LdZHkk2kbWWx8msIXr4YId3DiOkbmnLI91WJik0QPR5VmE0QoV1sY8HrOQztzLhCxVro3bA9kO-PGzA0Vt0iOUHIZ=w848-h847-s-no-gm?authuser=0"
+                "promotional": "https://lh3.googleusercontent.com/pw/AP1GczNOYMd8-BxoY8ONYwl5iSDNLpfBNlosqim962ujrTBsbPqETC9zb7ncyiLTQfMWqesW7OqwfrgsOsnkNf3wQxdFQI_wKqYzUXYuzcFeszWwVVLhxSHPX9aC_CawphhmPkFZ-Okt52JxEnSA_HpB71z1=w1316-h1210-s-no-gm?authuser=0"
             },
             "manufacturing": {
                 "start": "1989-01-01T00:00:00",
@@ -5108,7 +5179,7 @@
                 "wikipedia": "https://en.wikipedia.org/wiki/Shenyang_J-35",
                 "main": "https://focus.ua/static/storage/thumbs/1840x930/e/b5/eibsv6-3c005ff49a942c5f05fa898e73848b5e.webp?v=5162_1",
                 "main2": "https://defencesecurityasia.com/wp-content/uploads/2026/01/SEQUVKBGWVNCVB7ANIVMEZBJK4-scaled.avif",
-                "promotional": "https://lh3.googleusercontent.com/pw/AP1GczOVEGi_WSDdUwM00yPsF3JjXpGDM-uvpYGuawEYe4qIjypQQQGfL59PeFx7qaLoGmqhIviddOyCNVKtpu5ZGOex5L6x_J9DCaj1BCUGEDG_gEATmjvd0_FoI_W5I8c3m8a5Dt5YwctxsslH7McTK-eF=w1351-h987-s-no-gm?authuser=0"
+                "promotional": "https://lh3.googleusercontent.com/pw/AP1GczNwXczeXSW-FSX73Oj53YcMLKEhhD6LCOtpH1V5a9-3U5KcwciA17XeRi3wvbLr3zSinvAJo4I4qk0GjVrXbDTBpPZucIQDseXbAOZS_0MGt0Rc87jMVx0mL5B4xbTPZlf5kHWeoydWzWn91wxqFE4W=w1315-h1221-s-no-gm?authuser=0"
             },
             "manufacturing": {
                 "start": "2021-01-01T00:00:00",
@@ -5191,7 +5262,7 @@
             "url": {
                 "wikipedia": "https://ru.wikipedia.org/wiki/Messerschmitt_Bf_109",
                 "main": "https://upload.wikimedia.org/wikipedia/commons/9/95/Messerschmitt_Bf_109E_at_Thunder_Over_Michigan.jpg",
-                "promotional": "https://lh3.googleusercontent.com/pw/AP1GczOWVFojsM7hwkdx3rmAVLM8AAi-j_hnPT3Udrm7eUQT3cx5NHYTEhaNj-grL2Nm4oKkCpHuBO-EX8VYbq-0iCwgn1Eco5yMATFdm0p4yzUYpgib9qwCtNRhyrbIAla7i_iDZhystPFeW2KqC5oK6tcO=w1330-h1159-s-no-gm?authuser=0"
+                "promotional": "https://lh3.googleusercontent.com/pw/AP1GczOPv6vYeLnuqtSxcCP_yS72m9LFfOYFvPQWXff60kjaCsE_bEduiyyTVmEES1zAjX1gmZPrEMUVOSaYr2B3H6XajaUfBBKIk3YWI-nO7OOMa8TRhowJVYmpmPkOTRWcvLXH0lTnB-M9-Tp4fEVmy2jl=w864-h1152-s-no-gm?authuser=0"
             },
             "manufacturing": {
                 "start": "1936-01-01T00:00:00",
@@ -5209,8 +5280,8 @@
                     "grey": "_650",
                     "blue": "_670",
                     "White": "_630",
-                    "greenWhiteLarge": "_1050",
-                    "yellowGreenWhiteLarge": "_1090"
+                    "greenWhite_large": "_1050",
+                    "yellowGreenWhite_large": "_1090"
                 },
                 "actualImages": [
                     "/airplane-model-store3-state2-form1-lifeCycle-HTTPrequests-Hooks/images/planes-actual/bf-109-yellow-comp-1.jpg",
@@ -5253,7 +5324,7 @@
                 "colorsPrice": {
                     "white_24-46": 830,
                     "black_25-6": 850,
-                    "desert_2": 900
+                    "military_2": 900
                 },
                 "actualImages": [
                     "/airplane-model-store3-state2-form1-lifeCycle-HTTPrequests-Hooks/images/planes-actual/f-14-white-comp-1.jpg",
@@ -5414,7 +5485,7 @@
             "url": {
                 "wikipedia": "https://ru.wikipedia.org/wiki/McDonnell_Douglas_F-15_Eagle",
                 "main": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/F-15C_%D0%BD%D0%B0%D0%B4_%D0%A2%D0%B8%D1%85%D0%B8%D0%BC_%D0%BE%D0%BA%D0%B5%D0%B0%D0%BD%D0%BE%D0%BC.jpg/3840px-F-15C_%D0%BD%D0%B0%D0%B4_%D0%A2%D0%B8%D1%85%D0%B8%D0%BC_%D0%BE%D0%BA%D0%B5%D0%B0%D0%BD%D0%BE%D0%BC.jpg",
-                "promotional": "https://lh3.googleusercontent.com/pw/AP1GczP566NGFuHUUjOTI-CkAqEMbLTBrN7QCQpFuy1UjgtbEtKgMXEpmL_6mt30qm5nTGszZRa6e5RkgsYA9BfPJCOqHwP7KRigLsk58gdmdsBa84o2zrnruIJXpUrJcgqaebOa7oT-zz5DK_x7sPpHFLSy=w1400-h1002-s-no-gm?authuser=0"
+                "promotional": "https://lh3.googleusercontent.com/pw/AP1GczNR0SXTtLsCXkT5Ne1sXL_uYPJvUPFeaN40XQ1QrKeJ_bLh_wI2rkktZpBg2wz6qgXEjQCraNuvT40tSZ4gZNuuF07UIC1Njip2wwoxJdTJFmY0XMvJ7chwl27ZDyQQMqUenhV8WvKuWUaxsOXVGNVv=w864-h1152-s-no-gm?authuser=0"
             },
             "manufacturing": {
                 "start": "1976-01-01T00:00:00",
@@ -5428,7 +5499,7 @@
                 "colorsPrice": {
                     "silverSmall": 370,
                     "gray_26-12": "_920",
-                    "desert_26-32": "_1010"
+                    "military_26-32": "_1010"
                 },
                 "actualImages": [
                     "/airplane-model-store3-state2-form1-lifeCycle-HTTPrequests-Hooks/images/planes-actual/f-15-comp-1.jpg",
@@ -5566,8 +5637,8 @@
                     "silverlDark": 660,
                     "grey": 680,
                     "green": 690,
-                    "yellowBlueLarge": 1050,
-                    "greenRedLarge": 1090
+                    "yellowBlue_large": 1050,
+                    "greenRed_large": 1090
                 },
                 "actualImages": [
                     "/airplane-model-store3-state2-form1-lifeCycle-HTTPrequests-Hooks/images/planes-actual/p-51-comp-1.jpg",
@@ -5924,7 +5995,7 @@
                     "color4": "_480",
                     "color5": "_480",
                     "color6": "_480",
-                    "brownLargeX": 2500
+                    "brown_largeX": 2500
                 },
                 "_actualImages": [
                     "/airplane-model-store3-state2-form1-lifeCycle-HTTPrequests-Hooks/images/planes-actual/hurricane-comp-1.jpg",
@@ -6095,15 +6166,15 @@
                     48
                 ],
                 "colorsPrice": {
-                    "oldModel": 2900,
-                    "greenLarge": 1150,
-                    "silverLarge": 1190
+                    "grey_museumExhibit": 4500,
+                    "green_large": 1150,
+                    "silver_large": 1190
                 },
                 "_actualImages": [
-                    "/airplane-model-store3-state2-form1-lifeCycle-HTTPrequests-Hooks/images/planes-actual/av-8b-comp-1.jpg",
-                    "/airplane-model-store3-state2-form1-lifeCycle-HTTPrequests-Hooks/images/planes-actual/av-8b-comp-2.jpg",
-                    "/airplane-model-store3-state2-form1-lifeCycle-HTTPrequests-Hooks/images/planes-actual/av-8b-comp-3.jpg",
-                    "/airplane-model-store3-state2-form1-lifeCycle-HTTPrequests-Hooks/images/planes-actual/av-8b-comp-4.jpg"
+                    "/airplane-model-store3-state2-form1-lifeCycle-HTTPrequests-Hooks/images/planes-actual/p-38-comp-1.jpg",
+                    "/airplane-model-store3-state2-form1-lifeCycle-HTTPrequests-Hooks/images/planes-actual/p-38-comp-2.jpg",
+                    "/airplane-model-store3-state2-form1-lifeCycle-HTTPrequests-Hooks/images/planes-actual/p-38-comp-3.jpg",
+                    "/airplane-model-store3-state2-form1-lifeCycle-HTTPrequests-Hooks/images/planes-actual/p-38-comp-4.jpg"
                 ],
                 "_actualFullImages": [
                     "https://",
@@ -6190,6 +6261,77 @@
                     "https://lh3.googleusercontent.com/pw/AP1GczO9pojrOcjz5KrCR12A_TD440B3Wfv8rF3GWgYmbeKwb0OpPui144rNQNC8Gbsqy0dQdBokGC6Qy7-EI8cZQn21C8q29pnZ_ooyp5vbsNPnbhldKeaiw-KW_6JikaQZA7mTASWZ5L8qwuvquiAxXBdI=w2450-h1838-s-no-gm?authuser=0",
                     "https://lh3.googleusercontent.com/pw/AP1GczNMTQhrHErDpUluOgEtfXBwi529N-Fbwr7m-ASXdWjF6JJagrzor3n-GnkZVvSz4bwJua8JJgiNxkmp4IpUlWSRf5lI0JKZuGEVLjmjBB0meZN1qxBzVNIjp-7vARDTjs3GSz5kL1avS8Sq3FcB466p=w2450-h1838-s-no-gm?authuser=0",
                     "https://lh3.googleusercontent.com/pw/AP1GczOHj8EzLWrZv969bxk2o_IPT1CORzf-jfiUzfehzDBpSWSqD06NDjWHHAHD6z5U4CbxtH2xN3N3f-CyqWHFpHUPa5OpaQrBxXI4cxn1wqUT-dyp8TKVDtPKC3sr65gQOail_S4zYnn3apANA-5HwDzH=w2450-h1838-s-no-gm?authuser=0"
+                ]
+            }
+        },
+        {
+            "id": "0027",
+            "aircraftType": "plane",
+            "name": {
+                "brief": "Spitfire",
+                "full": "Supermarine Spitfire",
+                "nickname": "Спіт, Вогнеплюй, Шпиц,  («Spit», «Spitfire», «Spitz»)"
+            },
+            "info": {
+                "year": 1936,
+                "countries": [
+                    "Велика Британія"
+                ],
+                "type": "Винищувач",
+                "price": "12604 фунти стерлінгів (£3,1 млн -> $4,7 млн)",
+                "description": "Британський винищувач часів Другої світової війни. За своєю конструкцією це одномоторний суцільнометалевий моноплан з низько розташованим крилом і шасі що прибирається. Різні модифікації літака використовувалися в ролі винищувача, винищувача-перехоплювача, висотного літака, винищувача-бомбардувальника і літака-розвідника"
+            },
+            "url": {
+                "wikipedia": "https://ru.wikipedia.org/wiki/Supermarine_Spitfire",
+                "main": "https://upload.wikimedia.org/wikipedia/commons/3/31/Ray_Flying_Legends_2005-1.jpg?utm_source=ru.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+                "main2": "https://upload.wikimedia.org/wikipedia/commons/9/95/Supermarine_Spitfire_Mk_XVI_NR.jpg?utm_source=ru.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+                "promotional": "https://lh3.googleusercontent.com/pw/AP1GczOp6TBkdUNF72cBrA55GV0sqgG7Z7Xi5zLmlRdWzEyKyzDH3i0MGwHMroMewJ3nkZfhtPwnxxkpo3LVRKYHO7QN22Ofz6Ts16cU0-dDDfugX7pzah2V77R3MpNV6VDDZfqIEChR3w4RviPSy6Wb0-W3=w864-h1152-s-no-gm?authuser=0"
+            },
+            "manufacturing": {
+                "start": "1938-01-01T00:00:00",
+                "end": "1948-01-01T00:00:00"
+            },
+            "model": {
+                "scale": [
+                    48,
+                    35
+                ],
+                "colorsPrice": {
+                    "color1": "_550",
+                    "color2": "_550",
+                    "color3": "_550",
+                    "color4": "_550",
+                    "color5": "_550",
+                    "color6": "_550",
+                    "green_largeX": "_2950"
+                },
+                "_actualImages": [
+                    "/airplane-model-store3-state2-form1-lifeCycle-HTTPrequests-Hooks/images/planes-actual/spitfire-comp-1.jpg",
+                    "/airplane-model-store3-state2-form1-lifeCycle-HTTPrequests-Hooks/images/planes-actual/spitfire-comp-2.jpg",
+                    "/airplane-model-store3-state2-form1-lifeCycle-HTTPrequests-Hooks/images/planes-actual/spitfire-comp-3.jpg",
+                    "/airplane-model-store3-state2-form1-lifeCycle-HTTPrequests-Hooks/images/planes-actual/spitfire-comp-4.jpg"
+                ],
+                "actualFullImages": [
+                    "https://",
+                    "https://",
+                    "https://",
+                    "https://",
+                    "https://",
+                    "https://",
+                    "https://",
+                    "https://",
+                    "https://",
+                    "https://",
+                    "https://",
+                    "https://",
+                    "https://",
+                    "https://",
+                    "https://",
+                    "https://",
+                    "https://",
+                    "https://",
+                    "https://",
+                    "https://"
                 ]
             }
         }
