@@ -1141,7 +1141,7 @@
     "info": {
       "year": 1935,
       "countries": [
-        "Великобританія"
+        "Велика Британія"
       ],
       "type": "Винищувач, винищувач-перехоплювач, винищувач-бомбардувальник",
       "price": "4000-10000 фунтів стерлінгів",
@@ -1170,22 +1170,40 @@
         "color6": "_480",
         "brown_largeX": 2500
       },
-      "_actualImages": [
-        "/airplane-model-store3-state2-form1-lifeCycle-HTTPrequests-Hooks/images/planes-actual/hurricane-comp-1.jpg",
-        "/airplane-model-store3-state2-form1-lifeCycle-HTTPrequests-Hooks/images/planes-actual/hurricane-comp-2.jpg",
-        "/airplane-model-store3-state2-form1-lifeCycle-HTTPrequests-Hooks/images/planes-actual/hurricane-comp-3.jpg",
-        "/airplane-model-store3-state2-form1-lifeCycle-HTTPrequests-Hooks/images/planes-actual/hurricane-comp-4.jpg"
+      "actualImages": [
+        "/airplane-model-store3-state2-form1-lifeCycle-HTTPrequests-Hooks/images/planes-actual/hurricane-large-x-comp-1.jpg",
+        "/airplane-model-store3-state2-form1-lifeCycle-HTTPrequests-Hooks/images/planes-actual/hurricane-large-x-comp-2.jpg",
+        "/airplane-model-store3-state2-form1-lifeCycle-HTTPrequests-Hooks/images/planes-actual/hurricane-large-x-comp-3.jpg",
+        "/airplane-model-store3-state2-form1-lifeCycle-HTTPrequests-Hooks/images/planes-actual/hurricane-large-x-comp-4.jpg"
       ],
-      "_actualFullImages": [
-        "https://",
-        "https://",
-        "https://",
-        "https://",
-        "https://",
-        "https://",
-        "https://",
-        "https://",
-        "https://"
+      "actualFullImages": [
+        "https://lh3.googleusercontent.com/pw/AP1GczOFvv9vyCf-20hzWzWe3qoNEBZYDuldssAnDciu-mb8pIOWS10MgMWLu9auu8PBbRXp-iveFzrvlEfKHbhaxE8WWICP9bbhKh2fCZEP1wMg3v6662LLCtmhqKAs_ou0t19M4-khMosUl6W2RwpmBpUH=w2450-h1838-s-no-gm?authuser=0",
+        "https://lh3.googleusercontent.com/pw/AP1GczMLnVeVXjESP-jJ5VZLPUUcXXiKVE8S783cilFPv4QtxtXxb-GQLwRVzbiFkQqmixqddCNrdz8jWKX6xrORD6ankr8hSANNtCug_Ugbnr6bkA1TI9x48AqadwGCX4_2YFSnvPZ1HgmGHfapS6I4HWQJ=w2450-h1838-s-no-gm?authuser=0",
+        "https://lh3.googleusercontent.com/pw/AP1GczNxeYtFwospSqFPMxcLpSczYcYm5AHxHkudjbliSGPXaZPji1ne8J-0K_TvMojkBZ8caNwRF9N8GZDkAWGbobh7-cCOe9hKw-LNmdI8SXXSg8BWYKckiaOjZF_GAF_1x9YGOs8zbPA50JDE0A1ahFPj=w2450-h1838-s-no-gm?authuser=0",
+        "https://lh3.googleusercontent.com/pw/AP1GczMOO0pBtQQYPT9bTHgPJMTeT6aw9BqpoxRLRMRZHI5p1tQj-ItL9DTuvycfGoYEivWmdoqDAx7Cmmkw1_reVuTXCElxhPipRgTqJBdJQnEzHfnDsjirgzW8_x5rDXmUnt83UG5141-yU-TOv3ktQGrF=w2450-h1838-s-no-gm?authuser=0",
+        "https://lh3.googleusercontent.com/pw/AP1GczNpeEh0yAkGX6MqbZ2gbz7T39-yYLw2iKohGbBC016KiqHN0gaYaha1D11b7dYqB8BOshofmpMyT124GgCddYLJ0L62nNPh5Gg5Ir0n6H8JszCT5JyY4vWR-1yeRYRw7PsTD2op6eJWOfhfNBZctcUu=w2450-h1838-s-no-gm?authuser=0",
+        "https://lh3.googleusercontent.com/pw/AP1GczNlqwbnVJafJojEu3prs3G_4tC3yP9s7veXPbVtrLMq_CHvEp1og45cAcgaLU-I-TvTFRF85JcbZtiBBqMEZlgXGns9jaAwCxrSwvwuVIJihpj_pahS6eoEFuJ-V2In_bcR4P5dsVC6UeWpP0j8Yu7k=w2450-h1838-s-no-gm?authuser=0",
+        "https://lh3.googleusercontent.com/pw/AP1GczNYo8S_4AEK1l0IInYwmWdnmsDD73qYCm_NIErBTfHBPbVB27Z9mike5EGSx-C4y6q8PnkIPJvZj3Bd6JTd_0W6d-AMuX93eqIJ2WoY4CBT1jMIjFUGjf6x_QuTWGvpP_8TLuo9xNaGL-MECvSrRepA=w2450-h1838-s-no-gm?authuser=0",
+        "https://lh3.googleusercontent.com/pw/AP1GczM3p1PCQencRLc0slvPFgcF9tZ7-aVJrCkG68eqsncdljScJNKZXoCGYy8FJ-Hewt6woU2EcDykPJLc28aCg4P_QIjNoa50EtbxyGayWzwjPQMu1v6WccZqQkDxgHbLGx1ccY55wuVBhE5fUsbf-m3V=w2450-h1838-s-no-gm?authuser=0",
+        "https://lh3.googleusercontent.com/pw/AP1GczMzh7iy9l9ERybaeIVTOEUZOGTTnosme5khBBHxcDiPv1gvLYR_U7Jq08bRoz1GuVGAQvPpn8xKmHoLW3SjK592D_o6gfmlQZM9XlsiXmCkfAQwgLYh9lprma6rFbLEKXSndFrLk0uKIAZA3y8debyt=w2450-h1838-s-no-gm?authuser=0",
+        "https://lh3.googleusercontent.com/pw/AP1GczP9WS3uXP-EtBv-WrOhPJ6U-p9BaDmXThBiJzD001bvZ_3yH8lEqW6KyFkkBlBnZwSv5xpfFbom_4OJ4xO9_K5vsJRv6ycF4mFC3lFE9VT8nRV8Fmf3Y9eZAOBi0pu8lUMv8WwT0UKKMyHO_wT5UMf6=w2450-h1838-s-no-gm?authuser=0",
+        "https://lh3.googleusercontent.com/pw/AP1GczPqi8gJPS_ql0QSUreX71-KhFwtwg3liogSF42Je_yUnPw2kyWif0D2VIJDt7aoBYNK9d0vGqQTq6jbxDDcZaLX_HlpB-cYjpqzuErG1m8NLB3ME1mibSVR3t6o28rxV_t1bSTeqcIvxxOOh-FkMSUb=w2450-h1838-s-no-gm?authuser=0",
+        "https://lh3.googleusercontent.com/pw/AP1GczPxd20IVL6TjwEBXi5miLbfiq2jqVvahmQTi9n2Co7rAxrYUbYv15P0dF4sBFcYNpEO6W3KhFxpxY369WnqHF6xF-gUc3JH4xBGsUxRNBRGahu1lJM1elAV8GLqb_hTM4fJ8OngsNcuD5zjcgCbmePh=w2450-h1838-s-no-gm?authuser=0",
+        "https://lh3.googleusercontent.com/pw/AP1GczM8MzAZZV8GeTOqhFvWwEaSl4pXIOEuTsb0xog5SxrKZj6Lq4Z-3fmJL9f7Jsw-D-Lr-bEcX2eOLW2rHBC8EmitxSEKD3eCQRcfdmPrd34kQXgxL2nVqEMckWTlk5PlWcVlFBmWOe54kDcJdvej5ckO=w2450-h1838-s-no-gm?authuser=0",
+        "https://lh3.googleusercontent.com/pw/AP1GczNEkCY7eIf-DvRfuOAo0nHCKCEuUAOrILNEpSGDBcoMHCQUxxHmPdm6JknU6pyvOAX-lzPgBgferQr3CXGxr8SquTn04mfIzEspzRKt-ZOd9tFLbQ8QJ35v6xw-NGeZzXUrTXNsULdzQ8D-vzjUShiS=w2450-h1838-s-no-gm?authuser=0",
+        "https://lh3.googleusercontent.com/pw/AP1GczPJp1h69n45NZ1VX-fnSvKbwVyKSDQEh7QKiCfkC0FYctGg-NyzezveGMpQ6kJkhLQR6k2kYeOCClY1aGU_OIrYu4MQqmqpWYPM5sE77QDvnOY-EoTSWNl1gLwJdsMoMvt003oOfXlSvRF_oBerwYc6=w2450-h1838-s-no-gm?authuser=0",
+        "https://lh3.googleusercontent.com/pw/AP1GczNCgWkvt-V1RYdFOLdTIKZbqis5gf5ORnzb-yQAOizC_cHfCs_bLgiYxgffQtRS00fmlFS_oxXXeP4WrP-fCY36xGTTfCdgLq2R6Uw0GckFyHDGgdLbykubZ-zQ1qgKIHBLzfyRgMnQCbYgxCHSQ5Ac=w2450-h1838-s-no-gm?authuser=0",
+        "https://lh3.googleusercontent.com/pw/AP1GczPJEqPF3ze8E_1874iN3wMZJDPdvABhJNsc8wol9R9ZCAq4YPAUkWFV3zOwgMoHyVGgEbl-oXL5V8riV2MIMsGNQ1zeWxs5VRsNAPftaEE_yphwZTeWKJpYzqyCaCyUUva5D_qZqUXSu5q2PRyKA_dx=w2450-h1838-s-no-gm?authuser=0",
+        "https://lh3.googleusercontent.com/pw/AP1GczM4Hlj4WXoMJ44G4BvN8GSmrwkaFzkoHUAwC0Z04y6ENs6g0yzmQEPUcSEqd1ZM5uhBV-pmoxEZebGc5FUIsO78RX_JwW8yypyFtQgo_WpkxOBiOy0S8RsBiizrPm1GW0umhKwWgHMW6tM3lGx6r1V0=w2450-h1838-s-no-gm?authuser=0",
+        "https://lh3.googleusercontent.com/pw/AP1GczMxoUTs8OS4lJmzeMRVepmHlmxn_bXl8fTmIcXIIyj3LYdLFRj98IKs81cTTRqololMdvetHfqqf7Ampj6xonJ_o2ZPJQmS36w5k578Rxs7alWuLWp6kmhW_KphrGIVsWLIN3LX87KhnzvmKrFT64WQ=w2450-h1838-s-no-gm?authuser=0",
+        "https://lh3.googleusercontent.com/pw/AP1GczP-Tr7T2SbiVdg6u6HhATHHGA1ybKKVzwqSChL_N5Wo-BUD3d6y5BiBK9_NKWSZrC8psH2BgLZ6rrTIzWXZiUiPuL2clMOybAGDM_H_5lR58A_Df-Px6pD1rLHBVTGsV7kPyrmM9nNTRYqJj-HJ0pc1=w2450-h1838-s-no-gm?authuser=0",
+        "https://lh3.googleusercontent.com/pw/AP1GczOQpX6-vzNQEhy_c8WCwLT386vKZgX8bISE80-XNigKvI3p9ouWcUcxw7ueOmAEtoOT2Lq1Wcbb91Yy5f0D4qcPyez1Upzw1rIxeMj2dYCDh5IEHYc2K5gz-GNHGG1_RrCpQagVyO2R_wkjzd3fbDHa=w2450-h1838-s-no-gm?authuser=0",
+        "https://lh3.googleusercontent.com/pw/AP1GczPMRzb_hpeg9eDZZWe1_gRjUdtxncYND5fm5GZPac_9Nd-eVf5x6zFkUA2ZZdojFju-_POJN4BTQDcUOhMYkgtkOXWL65phzqx9AkKfcoKjrd2MIDuidK9htakKA5h4w7SUlXpsjsCQfnboGR0N6JBq=w2450-h1838-s-no-gm?authuser=0",
+        "https://lh3.googleusercontent.com/pw/AP1GczMyXoRvNDUCsCZrQLh8r20hlbwbfxIqPFqj7rqsZlfwup9hfmfturruF0yFK_pc8J-4j3ycPuTSB05FvKdg0Av3I6DVqHsv7HpliXvtcuQ-Qgr_I-6-5W8aG7N4anEECIOyqJzMX796hfUYe5VH6n8t=w2450-h1838-s-no-gm?authuser=0",
+        "https://lh3.googleusercontent.com/pw/AP1GczPB_ewMRH-5rd1u2oiHRvuqkZXC5eBKUbGWWjQ4E_vj-Tr3vtMiEeG4w2p2WjwNLWZuiMXukyaiHhWrqXPKZbjE1xBL4SoubyJKear-wsqO7lmHiCO7Ki4RDin0WpP4uCu3kPeJfm2QuAnXatTLTdDB=w2450-h1838-s-no-gm?authuser=0",
+        "https://lh3.googleusercontent.com/pw/AP1GczONWS6huOz1QdrMdHV1kegiZSNVT7e1UEKXrVrffzA51fS9vklVEiX-nOtraqecwwJlP5Jdh3oleJNw7KW1oQAlZZtEkwlvHKHNbhkHpfi_wpPDCe16W4pc_uCqadq_u7e0iwlQnxXijM0kPSWqUIFS=w2450-h1838-s-no-gm?authuser=0",
+        "https://lh3.googleusercontent.com/pw/AP1GczO84BYi222mF6APUBwGGPfcSV9ItL9Y21nvEvpMrWwgHjPxZqe4YNncV95xuIUxHk2_7xA3VXjhjwzq0ED2tU_4G3stQiWX8oq6XqSKyGejOxdKu8Lk5AvHLX1viOrUILdWYZVhPjEFtqkjE1CFJczT=w2450-h1838-s-no-gm?authuser=0",
+        "https://lh3.googleusercontent.com/pw/AP1GczMhK1xozjTpvdS6DjmmA4JQrQXL1gd4ees0wOsyn3qFqAAgfPBejfTZIEvK04AjPpGwdaD9OcN8wFEvWbdoVbZ0_NB1dlCCYOvc18hv1DlMUglOsEc_GCIP5XjMuCgQwuZttUQt_IR5M4cXh-1me08t=w2450-h1838-s-no-gm?authuser=0"
       ]
     }
   },
